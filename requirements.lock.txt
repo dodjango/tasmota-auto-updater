@@ -1,8 +1,8 @@
 aniso8601==10.0.1
 attrs==26.1.0
 blinker==1.9.0
-certifi==2026.10.23
-charset-normalizer==3.5.2
+certifi==2026.11.20
+charset-normalizer==3.5.3
 click==8.5.1
 coverage==7.16.2
 flasgger==0.9.7.1
@@ -21,7 +21,7 @@ jsonschema-specifications==2025.9.1
 markupsafe==3.0.4
 marshmallow==4.3.1
 mistune==3.4.0
-packaging==26.3
+packaging==26.4
 pluggy==1.7.0
 pygments==2.21.0
 pytest==9.2.0
@@ -31,7 +31,7 @@ pytest-timeout==2.4.0
 python-dateutil==2.9.0.post0
 python-dotenv==1.2.4
 pytz==2026.6
-pyyaml==6.0.3
+pyyaml==6.0.4
 referencing==0.37.0
 requests==2.34.2
 requests-mock==1.12.1
