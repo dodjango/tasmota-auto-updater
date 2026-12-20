@@ -12,7 +12,7 @@ flask-restful==0.3.10
 freezegun==1.5.5
 gunicorn==26.2.0
 hypothesis==6.168.5
-idna==3.21
+idna==3.22
 iniconfig==2.3.1
 itsdangerous==2.2.0
 jinja2==3.1.6
@@ -31,7 +31,7 @@ pytest-timeout==2.4.0
 python-dateutil==2.9.0.post0
 python-dotenv==1.2.4
 pytz==2026.6
-pyyaml==6.0.4
+pyyaml==6.0.5
 referencing==0.37.0
 requests==2.34.2
 requests-mock==1.12.1
@@ -40,6 +40,6 @@ rpds-py==2026.5.1
 six==1.17.0
 sortedcontainers==2.4.0
 typing-extensions==4.16.0
-urllib3==2.8.0
+urllib3==2.8.1
 watchdog==6.0.0
 werkzeug==3.1.9
